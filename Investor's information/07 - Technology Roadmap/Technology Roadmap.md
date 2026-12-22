@@ -5,7 +5,7 @@
 Confidential planning draft. Not an offer of securities; forecasts, planned capabilities and proposed terms are not verified commercial results.
 
 ## Current prototype and target
-Current: SQL Server development database, standardized masters and transaction data, Power BI analytics and scenario tabs with saved SQL records. Prototype has dynamic consulting firm/client branding. No live cloud deployment or certification asserted. **Client portal: not started.** Portal implementation, including client self-service, is a major Year 1 development deliverable. See [Client Portal Requirements](Client%20Portal%20Requirements.md).
+Current: **SQL Server backend approximately 90% developed (founder estimate, not a production-readiness assessment).** Existing SQL Server development database, standardized masters and transaction data, Power BI analytics and scenario tabs with saved SQL records. Prototype has dynamic consulting firm/client branding. No live cloud deployment or certification asserted. **Client portal: not started.** Portal implementation, including client self-service, is a major Year 1 development deliverable. See [Client Portal Requirements](Client%20Portal%20Requirements.md).
 Target: managed U.S. cloud portal and tenant-scoped service, standardized ingest and metrics, secured reporting, approval and export; Microsoft-centric infrastructure subject to capacity and license review.
 
 ## Target processing architecture

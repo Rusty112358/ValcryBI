@@ -8,7 +8,7 @@ Confidential planning draft. Not an offer of securities; forecasts, planned capa
 |---|---|
 | What is VALCRYBI? | Proposed commercial company delivering Sales IQ, managed sales margin analytics and pricing recommendations. |
 | What is the ask? | $1m equity; no debt, no grants assumed in the base. Terms negotiable. |
-| Is the product ready? | SQL and Power BI proof of concept demonstrated, including saved scenarios. The client portal has not been started. Secure commercial deployment, ERP format verification and self-service also remain unfinished. |
+| Is the product ready? | SQL Server backend estimated 90% developed by the founder; SQL and Power BI proof of concept demonstrated, including saved scenarios. The client portal has not been started. Secure commercial deployment, ERP format verification and self-service also remain unfinished. |
 | Is the projected GP realized? | No. Historical test +5 points modeled $2.382m incremental annual GP across 26,236 proposed rules; price sensitivity is a scenario assumption and no actual pricing was changed. |
 | Who is the target? | U.S. wholesale distributors with at least $10m annual sales. No geographic expansion initially. |
 | What will it cost? | Proposed $6k monthly direct list; partner volume tiers; onboarding and premium/add-ons TBD. |
