@@ -4,7 +4,7 @@
 
 ## Executive takeaway
 
-Sales IQ is designed to deliver managed, industry-specific sales intelligence and pricing optimization, rather than simply license the analytics tools needed to build an internal solution. At the proposed $6,000 monthly subscription ($72,000 annually), the illustrative five-year cost is $368,000 plus any onboarding fee, versus $916,800 for a modeled Microsoft custom-development scenario. Potential difference: $548,800 (approximately 60%).
+Sales IQ is designed to deliver managed, industry-specific sales intelligence and pricing optimization, rather than simply license the analytics tools needed to build an internal solution. At the proposed $6,000 monthly subscription ($72,000 annually), the illustrative five-year cost is $360,000 plus any onboarding fee and unquantified client employee time, versus $916,800 for a modeled Microsoft custom-development scenario. Potential difference: $556,800 (approximately 61%).
 
 These are planning scenarios, not vendor quotations, realized savings or proof that competitors require a dedicated employee.
 
@@ -28,12 +28,12 @@ Pricing basis: Oracle Professional $16 and Enterprise $80 per named user/month; 
 | Software subscription | $3,840 | $5,040 | $3,360 | $72,000 |
 | Startup and external implementation assistance | $10,000 | $10,000 | $10,000 | TBD |
 | Dedicated developer, fully loaded | $170,000 | $170,000 | $170,000 | $0* |
-| Training and employee time | $8,000 | $8,000 | $8,000 | $8,000 |
+| Training and employee time | $8,000 | $8,000 | $8,000 | Training included; internal employee time TBD |
 | Additional database/cloud infrastructure | $6,000 | $6,000 | $6,000 | Included* |
 | Additional development hardware | $2,000 | $2,000 | $2,000 | $0* |
-| **First-year estimated total** | **$199,840** | **$201,040** | **$199,360** | **$80,000 + onboarding TBD** |
+| **First-year estimated total** | **$199,840** | **$201,040** | **$199,360** | **$72,000 + onboarding TBD** |
 
-Custom data integration, development and routine maintenance are modeled within developer labor, separate from the illustrative external startup assistance. No additional physical server requirement is assumed. *The proposed Sales IQ managed offering is assumed to cover standard development and hosting without dedicated client-side development resources; scope and service economics are not yet validated. Existing client ERP costs and general IT overhead are excluded from all columns.
+Custom data integration, development and routine maintenance are modeled within developer labor, separate from the illustrative external startup assistance. No additional physical server requirement is assumed. *The proposed Sales IQ managed offering is assumed to cover standard development and hosting without dedicated client-side development resources; scope and service economics are not yet validated. Standard VALCRYBI-provided training is included in the subscription. Clients still devote their own employees' time to training and adoption; that cost is unquantified and excluded from VALCRYBI totals, whereas the illustrative $8,000 competitor allowance combines training and employee time. This is not a like-for-like training labor estimate. Adding an equal $8,000 allowance to the Sales IQ model would restore a five-year cost of $368,000 and $548,800 modeled savings versus Microsoft, before onboarding. Existing client ERP costs and general IT overhead are excluded from all columns.
 
 ## First-year cost comparison — chart data
 
@@ -42,7 +42,7 @@ Custom data integration, development and routine maintenance are modeled within 
 | Oracle | $199,840 |
 | Salesforce | $201,040 |
 | Microsoft | $199,360 |
-| VALCRYBI | $80,000 + onboarding TBD |
+| VALCRYBI | $72,000 + onboarding TBD |
 
 **Approved chart design for the investor deck:** horizontal bars, with Oracle/Salesforce/Microsoft in neutral gray and VALCRYBI in green. Use direct dollar labels and a zero-based common scale. Preserve the onboarding qualification.
 
@@ -53,17 +53,17 @@ Custom data integration, development and routine maintenance are modeled within 
 | Oracle | $199,840 | $179,840 | $919,200 |
 | Salesforce | $201,040 | $181,040 | $925,200 |
 | Microsoft | $199,360 | $179,360 | $916,800 |
-| VALCRYBI | $80,000 | $72,000 | $368,000 plus onboarding TBD |
+| VALCRYBI | $72,000 | $72,000 | $360,000 plus onboarding TBD |
 
 Subsequent years exclude initial startup, training and hardware assumptions. The model assumes constant prices, no additional training, no salary increases or hardware replacement, and no discounting. Other recurring costs not listed are unquantified.
 
-**Approved five-year chart design:** horizontal bars in same order and colors, include direct dollar labels and callout of potential $548,800 (approximately 60%) reduction versus the modeled Microsoft scenario, before Sales IQ's TBD onboarding charge.
+**Approved five-year chart design:** horizontal bars in same order and colors, include direct dollar labels and callout of potential $556,800 (approximately 61%) reduction versus the modeled Microsoft scenario, before Sales IQ's TBD onboarding charge and internal client employee time.
 
 ## Evidence and assumptions
 
 - Published US software rates: [Oracle cloud global price list, November 2026](https://www.oracle.com/sg/a/ocom/docs/corporate/pricing/oracle-paas-and-iaas-global-price-list.pdf#page=2); [Tableau Cloud detailed pricing](https://www.tableau.com/pricing/cloud); [Microsoft Power BI pricing](https://www.microsoft.com/en-us/microsoft-fabric/features/power-bi/pricing). Confirm current prices and licensing conditions before public release.
 - Labor benchmark: [BLS Occupational Outlook Handbook — Software Developers](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm), May 2025 median $135,980; $170,000 is a rounded proxy using 25% overhead, not a measured BI developer salary.
-- First-year training ($8,000), external implementation ($10,000 for competing custom builds), database/cloud allowance ($6,000), and hardware ($2,000) are hypothetical budgeting assumptions, not confirmed vendor costs.
+- First-year competitor training and employee-time allowance ($8,000), external implementation ($10,000 for competing custom builds), database/cloud allowance ($6,000), and hardware ($2,000) are hypothetical budgeting assumptions, not confirmed vendor costs.
 - Using an existing BI team, fractional developer, consultants or a more limited solution may substantially reduce competing platforms' incremental costs. Do not characterize the cost as unavoidable. Include a sensitivity test of 0.25, 0.5 and 1.0 dedicated developer equivalents.
 - Comparisons address custom analytics implementations; general BI platforms are not identical product offerings. Research direct pricing optimization competitors separately.
 - Sales IQ is a working prototype; commercially supported hosting, ERP mappings, onboarding, licensing, client support and production readiness still require validation.
