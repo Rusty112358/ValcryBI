@@ -8,6 +8,11 @@ Sales IQ is designed to deliver managed, industry-specific sales intelligence an
 
 These are planning scenarios, not vendor quotations, realized savings or proof that competitors require a dedicated employee.
 
+## Single-client versus consulting-firm model
+Unlike the single-business custom BI deployment used in our cost comparison, Sales IQ is designed for both direct business customers and consulting firms managing multiple independent client businesses. A consulting firm can use a common branded platform, standardized onboarding/reporting workflows and volume-priced subscriptions while each client's data, pricing assumptions, approvals and exports remain separately authorized. Firm/client branding is demonstrated in the prototype; centralized portal administration, tenant isolation and commercial partner workflows still require development and validation. General BI platforms can also support multi-customer deployments through configurations or embedded analytics; the differentiation is Sales IQ's intended purpose-built consulting workflow, not an assertion that rivals cannot serve multiple businesses.
+
+Our TCO table models one independent client's custom BI deployment, not the necessarily higher or lower cost of a shared multi-client architecture. Do not multiply each competitor's single-client cost by five without accounting for shared developer, infrastructure, licensing and security costs. Sales IQ proposes a common service with per-business subscriptions and volume discounts: five active clients at $5,400/month each yield $27,000/month ($324,000 annual run rate), compared with $30,000/month at list price. This partner example is distinct from the $72,000 per-client direct TCO comparison.
+
 ## Published software pricing
 
 Assumption: 20 total users, two creators and 18 viewers for Tableau. Sales IQ coverage of 20 users is a proposed commercial assumption, not a finalized licensing commitment.

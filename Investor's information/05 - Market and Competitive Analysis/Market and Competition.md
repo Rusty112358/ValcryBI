@@ -9,6 +9,17 @@ U.S. Census 2022 Economic Census EC2242BASIC reports 265,472 wholesale trade fir
 
 Initial target: U.S. distributors with annual sales ≥$10m; no maximum. Prioritize verticals with customer-specific pricing, accessible ERP records, a decision-maker willing to sponsor a pilot and measurable margin analysis need. Research firm-size receipts data for a qualified SAM; remove duplicated entities, subsidiaries and firms without compatible data/purchasing capacity. No unverified TAM dollar or penetration claim. Illustrative scenario: if qualified market were 5,000 companies, 50 customers would equal 1% penetration and list-price potential annual subscription revenue for all 5,000 would equal $360m; scenario only, not measured market size. Year-5 goal is 50 paying clients/$3.6m year-end run rate at full price.
 
+## Multi-client consulting-firm differentiation
+Unlike the single-business custom BI deployment used in our cost comparison, Sales IQ is designed for both direct business customers and consulting firms managing multiple independent client businesses. A consulting firm can use a common branded platform, standardized onboarding/reporting workflows and volume-priced subscriptions while each client's data, pricing assumptions, approvals and exports remain separately authorized. Firm/client branding is demonstrated in the prototype; centralized portal administration, tenant isolation and commercial partner workflows still require development and validation. General BI platforms can also support multi-customer deployments through configurations or embedded analytics; the differentiation is Sales IQ's intended purpose-built consulting workflow, not an assertion that rivals cannot serve multiple businesses.
+
+| Example: five active businesses | Monthly | Annual run rate |
+|---|---:|---:|
+| Direct list subscription, 5 × $6,000 | $30,000 | $360,000 |
+| Consulting partner, 5 × $5,400 (10% discount) | $27,000 | $324,000 |
+| Illustrative partner pricing spread if billed at $6,000 each | $3,000 | $36,000 |
+
+Partner spread is before the firm's own expenses or advisory fees. These figures are proposed pricing, not committed clients or revenue. The multi-client distribution channel may reduce acquisition effort and onboarding duplication; quantify that benefit during pilots.
+
 ## Competitive landscape
 | Alternative | Positioning | Sales IQ response |
 |---|---|---|
