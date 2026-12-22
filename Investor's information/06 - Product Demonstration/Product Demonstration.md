@@ -13,6 +13,9 @@ Confidential planning draft. Not an offer of securities; forecasts, planned capa
 6. Unclassified Pricing Opportunity: 50% configurable target; preserve higher margins by default. Current prototype dataset reportedly has zero qualifying Unclass transactions; use only approved synthetic demo data for that feature.
 7. Proposed Pricing Matrix & Export: live preview → explicitly saved SQL scenario → review current versus proposed price/operator/multiplier → approved-only export. No ERP upload during demo.
 
+## Explanation: what does a margin increase mean?
+Gross profit is sales revenue minus cost of goods sold; gross margin is gross profit divided by sales revenue. For an illustrative product selling at $100 with a $75 cost, current gross margin is 25%. At unchanged cost, target margins of 28%, 30% and 32% (increases of 3, 5 and 7 percentage points) imply proposed unit prices of $104.17, $107.14 and $110.29 respectively, before any ERP rounding or volume response. The percentage-point adjustment is a change in margin, not a percentage increase in selling price. Price sensitivity estimates possible volume response using the selected assumptions. The reported historical results below compare each proposed scenario with the baseline; they must not be added together or represented as realized profit. Exact test assumptions must be retrieved from the saved records before external presentation.
+
 ## Evidence register (developer-reported, not independently re-run)
 | Scenario | Proposed rules | Modeled incremental annual GP |
 |---|---:|---:|

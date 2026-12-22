@@ -9,7 +9,8 @@ Confidential planning draft. Not an offer of securities; forecasts, planned capa
 | What is VALCRYBI? | Proposed commercial company delivering Sales IQ, managed sales margin analytics and pricing recommendations. |
 | What is the ask? | $1m equity; no debt, no grants assumed in the base. Terms negotiable. |
 | Is the product ready? | SQL Server backend estimated 90% developed by the founder; SQL and Power BI proof of concept demonstrated, including saved scenarios. The client portal has not been started. Secure commercial deployment, ERP format verification and self-service also remain unfinished. |
-| Is the projected GP realized? | No. Historical test +5 points modeled $2.382m incremental annual GP across 26,236 proposed rules; price sensitivity is a scenario assumption and no actual pricing was changed. |
+| What is a 5-percentage-point increase in margin? | A gross margin of 25% would target 30%; this is not a 5% increase in selling price. At $75 cost and $100 current price, the illustrative proposed price would be $107.14 before rounding. |
+| Is the projected GP realized? | No. Historical data and selected assumptions were used to model what might happen if margins increased by 5 percentage points. This scenario estimated $2.382m additional annual gross profit across 26,236 proposed pricing rules. Actual demand may respond differently; no client pricing was changed. |
 | Who is the target? | U.S. wholesale distributors with at least $10m annual sales. No geographic expansion initially. |
 | What will it cost? | Proposed $6k monthly direct list; partner volume tiers; onboarding and premium/add-ons TBD. |
 | Why not build in Power BI? | Sales IQ aims to package data, distribution pricing logic and managed workflow. Microsoft and other platforms are credible alternatives; cost savings depend on actual internal capacity. |
