@@ -1,10 +1,10 @@
 # Sales IQ — Power BI user guide
 
-**VALCRYBI | Draft v0.1 | December 22, 2026**
+**VALCRYBI | Working draft v0.2 | December 22, 2026**
 
-Audience: wholesale distribution owners, finance and pricing managers, sales leaders, consulting-firm analysts and authorized client administrators.
+For business owners, finance/pricing managers, sales leaders and consulting-firm analysts. Training and onboarding are intended to be included in the subscription.
 
-This guide describes the Sales IQ Power BI prototype and the intended end-user workflow. It is based on the report pages and controls documented during development, not an inspection of the latest local PBIX. Some page captions and control labels are working names; verify the final report inventory and add approved screenshots before distributing to clients. The client portal has not been started; saved-scenario operations currently use a local prototype command and ERP import compatibility is unverified.
+This guide now follows the actual **saved** `Unclass Logo Check.pbix` report inventory dated December 22, 2026: **26 tabs, 316 visual containers, 89 slicers, no pages marked hidden**. The review inspected saved layout and authoring scripts, not the live interactive model; actual visual rendering, full measures, permissions and unsaved edits remain unverified. The [report atlas](Power%20BI%20Report%20Atlas.html) includes redacted layout diagrams, not screenshots. Download and open the HTML in a browser to view them. The [technical review](Power%20BI%20Technical%20Review.md) contains source evidence, calculation and deployment limitations. This draft is not a client release.
 
 ## 1. Getting started
 
@@ -36,7 +36,7 @@ Exact controls vary by page and report version.
 | Vendor | Analyze supplier-associated items |
 | Pricing classification | Compare L1, L2, L3, L4 or Unclass where applicable |
 
-Use the filter dropdowns to select values; clear a selection to restore the broader context. Clicking chart marks may filter related visuals, depending on report configuration. Check the active page/report filters when totals differ. Some slicers are synchronized across specific pricing pages; never assume every filter is synchronized. Use the reporting date rather than today's calendar date to interpret the latest available data.
+Use the filter dropdowns to select values; clear a selection to restore the broader context. Clicking chart marks may filter related visuals, depending on report configuration. Check the active page/report filters when totals differ. Slicer synchronization and visual interactions have not been independently verified; never assume selections carry to another page. Use the reporting date rather than today's calendar date to interpret the latest available data.
 
 ### Key measures
 
@@ -50,7 +50,6 @@ Use the filter dropdowns to select values; clear a selection to restore the broa
 | High / Low margin | Highest/lowest qualifying margin for the displayed customer/item and period, at the report's defined grain |
 | Average margin | Weighted aggregate gross margin, not simple average of line percentages, where configured |
 | 12-month spread | High minus low margin over the reporting period, expressed in percentage points where defined |
-| ARR | Annual recurring revenue for subscription modeling; not a client-report sales measure |
 | Price elasticity | Scenario assumption about quantity response to price changes |
 | Break-even volume loss | Maximum modeled volume reduction before the proposed price is no more profitable than the baseline, under stated assumptions |
 
@@ -68,181 +67,423 @@ Gross margin is not markup. A $75 cost and $100 price gives $25 GP, 25% gross ma
 
 A classification is associated with the applicable pricing rule/transaction context, not an immutable attribute of an item: the same item may have different classifications across customers. Preserve precedence, effective dates, branch and ERP-specific basis/operator rules. Where a client provides a usable pricing matrix, classification-aware views are used; otherwise use the basic sales/margin layout and do not infer pricing-matrix matches.
 
-## 2. Page-by-page reference
 
-This inventory covers the report pages worked on during the project. Earlier customer/item analysis captions may differ in the saved report. The pricing section's intended order is Pricing Impact Simulator → Price Sensitivity Analysis → Unclassified Pricing Opportunity → Proposed Pricing Matrix & Export.
+## 2. Saved report pages (in existing order)
 
-### Overview — sales performance at a glance
+Start client demonstrations at Executive Overview or Overview, not the first research tab. Research pages, older prototypes and Blank are documented for completeness; remove or hide them from the client-facing navigation after review. Page status describes the saved definition, not successful runtime acceptance.
 
-**Purpose:** establish the business baseline before investigating specific customers, items or pricing opportunities.
+### 01 — Cluster Analysis
 
-**What to review:** sales, costs, gross profit, overall weighted margin, unique invoices, customer counts, item counts and quantities sold where shown. Active customers are determined by the selected period, not permanent deletion/inactivation from the master.
+**Status:** Research / unfinished.
 
-**How to use:** check client and reporting date, apply branch/region and exclusion selections, review headline KPIs, then move to customer, item or margin pages. When comparing figures, confirm the same time window, cost basis and exclusions. Counts of unique invoices differ from invoice line counts.
+**Purpose:** Research links for designing customer segments.
 
-### Overall Margin — profitability overview
+**What you see:** Research/reference text and branding only. No customer groups or analytical visualization.
 
-**Purpose:** understand aggregate gross profitability and evaluate margin distribution or comparisons displayed in the report.
+**Filters:** No local slicer in saved layout.
 
-**How to use:** select the scope and compare sales, cost, GP and margin. Margin should be calculated as total GP divided by total sales. A group with many small low-margin transactions may have a different effect from a few large losses; use dollar GP as well as percentage margin. The user reported the overall-margin fix completed. Exact latest chart captions are pending PBIX inspection.
+**How to use:** Use the references only to plan clustering. No cluster assignments or performance KPIs are displayed.
 
-### Monthly Stat — monthly trends
+**Important limitation:** Research only. The heading mentions 12 months of margin. Distinguish this from tab 15.
 
-**Purpose:** compare monthly sales, cost, gross profit and margin to understand seasonality, trend changes and unusual months.
+### 02 — Also Bought
 
-**How to use:** review months in date order, distinguish current and prior periods when available, examine the same month across years if the report provides comparison, use branch/customer/item filters as relevant. Verify the latest month is complete or clearly identified as partial. Do not interpret an incomplete month as a full-month decline.
+**Status:** Research / unfinished.
 
-**Status:** earlier work identified Monthly Stat as a correction item; final completion and exact visual layout have not been independently confirmed.
+**Purpose:** Would help identify products purchased together.
 
-### Customer — customer performance and segmentation
+**What you see:** Research/reference text and branding only. No basket analysis, item-pair frequency, support or confidence measure.
 
-**Purpose:** identify customers driving sales, profitability, margin erosion, and opportunities for focused review.
+**Filters:** No local slicer in saved layout.
 
-**What to review:** customer identity, active/total customer counts, sales, GP, weighted margin, customer group/CPT, branch, exclusion status where present. Customer master records persist even if they have no sales in a selected period.
+**How to use:** There is no basket selection or pair table. Do not infer associations from the page.
 
-**How to use:** apply date, branch, customer/CPT and exclusion filters; sort by sales or GP; compare high-revenue low-margin customers with smaller high-margin accounts; review underlying transactions before suggesting a change. If filters fail to propagate, confirm relationship configuration with the administrator rather than interpreting totals.
+**Important limitation:** Contains the same cluster research links as tab 01. No co-purchase analysis.
 
-### Item — product performance
+### 03 — Monthly Margins
 
-**Purpose:** identify high- and low-profit products, cost/price anomalies, and groups with pricing opportunities.
+**Status:** Incomplete / reconcile.
 
-**What to review:** item number and description, sales, quantity, cost, GP, margin, PPT, vendor and other item attributes where shown.
+**Purpose:** Compare profitability across months and customer pricing groups.
 
-**How to use:** select an item, vendor or PPT, compare contribution rather than margin percentage alone. Look for items with negative GP, high sales and low margin, or unusually variable margins. Use Margin Exceptions for transaction evidence. Investigate unit-of-measure normalization and cost data if values appear implausible.
+**What you see:** Customer-by-month and matrix-level gross margin matrix; CPT sales, cost, GP and GM table.
 
-### Customer margin range — rolling 12 months (working page name)
+**Filters:** No local slicer in saved layout.
 
-**Purpose:** identify variation in realized margins by customer and item combination. Depending on the version, classification-aware and basic views may be separate pages or alternate layouts.
+**How to use:** Read customer GM by matrix level and month. Compare CPT sales and cost with GP. A falling rate can coexist with higher GP when sales grow.
 
-**Key values:** high, weighted average, low and spread for the latest 12 months; where pricing information exists, identify applicable pricing classification.
+**Important limitation:** An author note asks for high, low and average. No dedicated trio is bound.
 
-**How to use:** select customer, CPT, product and other relevant filters; sort by spread to find inconsistent pricing, then prioritize by sales and negative GP. Check extreme low/high observations in transaction details. A wide spread can result from valid negative margins, small sales denominators, returns or cost anomalies. It is not by itself proof of a bad matrix.
+### 04 — Forecast Margins
 
-### Item margin range — rolling 12 months (working page name)
+**Status:** Research / unfinished.
 
-**Purpose:** compare profitability variation for an item across customers, customer groups and price rules.
+**Purpose:** Intended to forecast profitability.
 
-**Key values:** high, weighted average, low, spread, sales/cost/GP, applicable L1–L4 or Unclass where available.
+**What you see:** No forecast chart, assumptions, prediction or future period is bound.
 
-**How to use:** select item/PPT/vendor; inspect the customer-specific margins before revising an item-wide or group-wide price. Compare classification, costs, volume and applicable quantity/branch rules. The same item can have multiple classifications. When no pricing matrix is supplied, use the basic range analysis.
+**Filters:** No local slicer in saved layout.
 
-### Margin Exceptions — extreme margin review
+**How to use:** Check the refresh label only. No forecast period or predictive measure is bound.
 
-**Purpose:** identify the transactions responsible for unusually high or low margins and quantify their business effect.
+**Important limitation:** Two refresh cards and a firm card. No analytical content.
 
-**Layout:** compact KPI area, exception summaries/charts and expandable transaction detail; current exact chart fields require report verification.
+### 05 — Profit/Losss
 
-**How to use:**
-1. Select period, branch, classification, customer or item as appropriate.
-2. Investigate the extreme values in the detail table, including sales, cost, customer, item and GP.
-3. Confirm the source invoice, cost definition, quantity and applicable exclusions.
-4. Separate valid loss-making sales from source errors.
-5. Treat exception review as an investigation, not automatic removal or automatic repricing.
+**Status:** Research / unfinished.
 
-Example: if sales are $100 and cost is $125, GP is −$25 and margin is −25%. When sales are very small compared with cost, spread may be exceptionally large; look at the underlying dollar amounts and denominator.
+**Purpose:** Intended to summarize earnings.
 
-### Pricing Impact Simulator — preliminary opportunity analysis
+**What you see:** No P&L results or operating expense measures. This is not a financial statement.
 
-**Purpose:** estimate potential incremental gross profit from a selected margin improvement, before evaluating price sensitivity more thoroughly.
+**Filters:** No local slicer in saved layout.
 
-**Controls:** pricing classification L1–L4 (initial focus L4), margin increase in percentage points, manual sales volume change and unit cost change where available. Filter by business segment and items/customers as desired.
+**How to use:** Do not infer net income from this template. GP excludes operating expenses.
 
-**How to use:** select the classification and relevant scope; compare margin scenarios (e.g., +3, +5, +7 points) against current GP. Change cost/volume assumptions to explore alternatives. A manual volume change means a modeled increase or decrease in units relative to the historical baseline; it is not a historical trend or confirmed customer loss.
+**Important limitation:** Caption is spelled Profit/Losss. Only branding, refresh and a margin heading are present.
 
-**Important:** this page is exploratory; it is not an export source. Use Price Sensitivity Analysis for existing classified pricing proposals. The two pages are alternatives; never add their profit opportunities together.
+### 06 — Executive Overview
 
-### Price Sensitivity Analysis — evaluate risk of price changes
+**Status:** Saved analytical layout; runtime not verified.
 
-**Purpose:** consider demand response to proposed pricing, estimate projected GP and determine the modeled break-even volume loss.
+**Purpose:** Compare sales growth against costs and customer reach.
 
-**Controls:** classification L1–L4 (default L4 originally proposed), margin increase, elasticity and unit cost change; branch/region/customer/CPT/item/PPT/vendor filters where implemented. The elasticity value is adjustable, not measured from the customer's actual behavior.
+**What you see:** Gross sales, GP and gross margin cards; active and total customers; master and sold items, distinct invoices, units; monthly sales and cost line chart.
 
-**How to use:**
-1. Select classification and scope.
-2. Choose target margin increase in percentage points and cost assumptions.
-3. Adjust elasticity: zero means no modeled quantity response; −0.50 means a 1% selling-price increase is approximated as a 0.5% quantity decrease.
-4. Compare projected price increase, quantity response, incremental GP and break-even volume loss.
-5. Review CPT/PPT and customer/item detail. High sensitivity means a proposed change may be less attractive.
-6. Move to Proposed Pricing Matrix & Export when the scenario is ready; changing the source slicers should update the live preview, not a saved historical scenario.
+**Filters:** Industry; Exclusions; Date Range; Branch
 
-**Illustrative calculation:** current price $100, cost $75, gross margin 25%, volume 1,000 units. Target 30% is a five-percentage-point increase, not a five-percent price increase. Revised price = $75 ÷ (1 − 0.30) = $107.14. At elasticity −0.50 using the linear approximation, volume falls 3.57% to about 964 units. Projected GP is about $31,000 versus $25,000; modeled incremental GP about $6,000. Break-even volume loss is about 22.2%, assuming unchanged cost and a uniform loss rate. These are examples, not measured client results. Invalid margins/costs, quantities or zero denominators must be flagged; aggregate results should be calculated at the appropriate pricing grain before aggregation.
+**How to use:** Set dates, exclusions, industry and branch. Compare sales and cost lines. The gap approximates GP when the cost basis matches. Check distinct buyers against master counts.
 
-### Unclassified Pricing Opportunity — fallback pricing review
+**Important limitation:** The gross margin card uses the item master measure. Check its filter context against transaction totals.
 
-**Purpose:** identify unclassified transactions and model a target gross margin for new pricing recommendations.
+### 07 — Exec Customer & Items
 
-**Controls:** target margin (initial proposed default 50%), preserve higher margins (default true originally), volume change, unit cost change, business filters.
+**Status:** Saved analytical layout; runtime not verified.
 
-**How to use:** select relevant scope, review current sales/GP/margin, choose target and determine whether to preserve margins already above target. Review potential new pricing rules and verify no existing applicable rule would be overridden. A 50% gross margin implies a price of twice cost for a simple cost-based price, not a 50% markup. Pricing basis/operator rules may require conversion.
+**Purpose:** Identify which accounts and products explain executive totals.
 
-**Prototype limitation:** the historical test dataset reportedly contained no qualifying Unclass transactions; blank or zero qualifying results may be expected. Visual field errors are a separate problem, not explained by absence of data. Ask the administrator to investigate errors; do not alter source classification merely to populate the chart.
+**What you see:** Total sales, GP, profit margin, customer/item counts and monthly sales/cost lines; separate customer and item ranking/detail tables.
 
-### Proposed Pricing Matrix & Export — controlled implementation review
+**Filters:** Industry; Exclusion; Date Range; Branch
 
-**Purpose:** consolidate recommendations from Price Sensitivity Analysis (existing L1–L4) and Unclassified Pricing Opportunity (new rules). Exclude Pricing Impact Simulator as an export source.
+**How to use:** Choose a branch and time period. Sort both detail tables by GP. Compare ranks with sales and check the monthly trend.
 
-**Live Preview:** reflects selected source assumptions. Use independent include/exclude selections for classified and unclassified recommendations where implemented. Review current versus proposed pricing values, target margin, projected GP, status and effective date.
+**Important limitation:** An explicit interaction override links Items Sales to Total Sales. Do not assume a row selection changes the headline.
 
-**Saved Scenario:** captures selected parameters and proposed rule records in SQL. Unlike Live Preview, saved records should not change when subsequent slicers or source data change. For a new target (e.g. 3 instead of 5 points), generate a new scenario/version rather than overwrite a previous approved scenario.
+### 08 — Overview
 
-**Review and export steps:**
-1. Confirm source page, client, filters, margin target, elasticity/cost/volume assumptions and effective date.
-2. Save a new scenario explicitly. Current prototype uses a one-time local save operation; a commercial self-service button/workflow does not yet exist.
-3. Refresh the appropriate report queries and select the saved scenario; verify totals match the source scenario and saved ID.
-4. Compare rule-level current/proposed basis/operator/value, customer/group, item/group, branch, quantity and date applicability. Resolve overlaps, unsupported conversions and missing bases.
-5. Approve only eligible proposals through the authorized workflow. Do not approve actual client pricing in the prototype merely to generate a demonstration.
-6. Produce a review workbook and approved-only ERP CSV when supported. The test CSV contained synthetic records; Eclipse import format remains unverified. Do not upload a draft to a production ERP.
-7. Retain audit history and approved version; implementation remains under client authority.
+**Status:** Saved analytical layout; runtime not verified.
 
-**Why saves matter:** client A may choose a three-point adjustment; client B may choose five. Each must retain their own parameters, proposals and approvals. The report must not silently reuse a hardcoded adjustment or another client's scenario.
+**Purpose:** Size the active business and compare it with the available customer and item base.
 
-### Blank — report template (administrator only)
+**What you see:** Total sales, active and total customers, total items, unique items sold, quantity and invoice count; customer and item detail; stacked sales area chart.
 
-**Purpose:** reusable layout for additional report pages: dynamic consulting-firm logo, firm name, client name, reporting date and Powered by VALCRYBI branding. ShowFirmLogo is intended to default true (as configured). The page is not a business-analysis view and should not be exposed as an operational user task. Maintain the template rather than manually hardcode one firm's branding into pages.
+**Filters:** Industry; Exclusion; Date Range
 
-## 3. Suggested end-user workflows
+**How to use:** Set date, industry and exclusion state. Compare distinct buyers with customer master rows. Compare sold items with the item master. Use each series value in the stacked area chart, not stack height, for sales.
 
-| Business question | Recommended page sequence |
+**Important limitation:** Item table interactions with three totals are overridden. No direct branch or region slicer appears here.
+
+### 09 — Customers
+
+**Status:** Saved analytical layout; runtime not verified.
+
+**Purpose:** Find large accounts with poor returns or inconsistent exclusion treatment.
+
+**What you see:** Customer detail and sales totals; customer exclusions, last transaction and month activity; purchase mix and profitability.
+
+**Filters:** Exclusion; Date Range; Industry; Branch
+
+**How to use:** Choose a branch, industry and period. Sort by sales, then review GP, last transaction and exclusion flags. Compare purchase mix with the month chart.
+
+**Important limitation:** Customer master flags and transaction exclusion are separate fields. Their precedence requires model validation.
+
+### 10 — Items
+
+**Status:** Saved analytical layout; runtime not verified.
+
+**Purpose:** Spot high-volume products with weak margins.
+
+**What you see:** Item sales and item group detail, sales/margin and month activity; compare high-volume products with low GP.
+
+**Filters:** Exclusion; Date Range
+
+**How to use:** Set the invoice dates and exclusion state. Compare item grouping, item sales and monthly activity. Check margins before treating volume as value.
+
+**Important limitation:** Two views share the Items Sales title. No vendor or PPT slicer is bound on this tab.
+
+### 11 — Branch
+
+**Status:** Saved analytical layout; runtime not verified.
+
+**Purpose:** Compare locations using customer activity and profitability.
+
+**What you see:** Branch-level buyer and invoice counts, sales and customer purchases; compare customer concentration across locations.
+
+**Filters:** No local slicer in saved layout.
+
+**How to use:** Compare branch invoice and buyer counts with sales, then inspect customer purchases. Concentration in one buyer may explain a branch result.
+
+**Important limitation:** No local date or branch slicer. Verify the reporting period before comparing with executive tabs.
+
+### 12 — Monthly Stat
+
+**Status:** Incomplete / reconcile.
+
+**Purpose:** Reconcile the effect of cleaning sales, removing noncustomer activity and applying business exclusions.
+
+**What you see:** Three monthly tables with sales, cost, GP, margin and distinct invoice counts. Intended stages are cleaning, noncustomer removal and business exclusions; current field bindings do not establish different stages.
+
+**Filters:** No local slicer in saved layout.
+
+**How to use:** Compare the same month in all three tables. Reconcile distinct invoices, sales, GP and margin. Identical results cannot establish that exclusions had no effect.
+
+**Important limitation:** All three use tblEligibleData with the same bindings. No separate filter was found. The description mentions 24 months and successive exclusions. Treat that reconciliation as unresolved.
+
+### 13 — Overall Margins
+
+**Status:** Saved analytical layout; runtime not verified.
+
+**Purpose:** Compare margin mix by transaction, invoice, customer, product and pricing group.
+
+**What you see:** Margin distribution summaries by transaction, invoice, customer, product and pricing group. Compare sales and GP share; line counts and unique invoice counts differ.
+
+**Filters:** No local slicer in saved layout.
+
+**How to use:** Compare sales share with GP share. Check counts carefully because nonblank lines and distinct invoices measure different things. Avoid adding overlapping summaries.
+
+**Important limitation:** The customer type title contains “Proudct” and references industry and PPT. Check intended CPT mapping. No explicit rolling date slicer.
+
+### 14 — Blank
+
+**Status:** Author template.
+
+**Purpose:** Provide a page template for report authors.
+
+**What you see:** Firm branding, report heading and refresh metadata only. Template for report authors; do not use for analysis.
+
+**Filters:** No local slicer in saved layout.
+
+**How to use:** Use as a layout reference only. There is no operational KPI to interpret.
+
+**Important limitation:** No hidden flag. The guide calls this administrator-only. A firm field and image do not establish dynamic logo switching or access control.
+
+### 15 — Cluster Analysis
+
+**Status:** Incomplete / reconcile.
+
+**Purpose:** Explore customer clusters and sales concentration.
+
+**What you see:** Customer matrix and sales by cluster; unbound KPI, aggregated cluster label and distinct quantity count rather than total units.
+
+**Filters:** No local slicer in saved layout.
+
+**How to use:** Expand the matrix where available and compare sales by customer. The quantity field counts distinct quantities, not total units.
+
+**Important limitation:** The KPI lacks a query or field assignment. The cluster label is aggregated. Confirm the intended cluster and quantity definitions.
+
+### 16 — Pricing Matrix
+
+**Status:** Saved analytical layout; runtime not verified.
+
+**Purpose:** Review margin ranges for customer and item combinations by price level.
+
+**What you see:** Customer/item detail with high, low, average, spread and applied classification; monthly simple mean of transaction margin percentages.
+
+**Filters:** AppliedPriceLevel
+
+**How to use:** Select one applied level, then compare high, low and average values with the month chart. Check a wide spread against individual sales.
+
+**Important limitation:** The line aggregates GrossMarginPct by arithmetic mean. A weighted rate can differ materially. This is distinct from saved proposals.
+
+### 17 — Margin Opportunity
+
+**Status:** Saved analytical layout; runtime not verified.
+
+**Purpose:** Prioritize accounts with volatile margins and large sales exposure.
+
+**What you see:** Customer/item margin range table; average margin against sales scatter plot; monthly simple mean of margin percentages.
+
+**Filters:** No local slicer in saved layout.
+
+**How to use:** Compare the scatter plot with the detail table. Look at monthly movements before reviewing high-sales, low-average accounts.
+
+**Important limitation:** The heading says No Matrix. No explicit unmatched-rule filter is evident in page filters. The trend averages percentages.
+
+### 18 — Customer / Item Margin
+
+**Status:** Saved analytical layout; runtime not verified.
+
+**Purpose:** Investigate margin volatility over a customer and item hierarchy.
+
+**What you see:** High, weighted average, low and spread KPIs; monthly high/low/weighted trend; customer scatter, hierarchical customer/item detail and sparkline.
+
+**Filters:** CPT; PPT; Branch; Cust Name; Item Number; Year
+
+**How to use:** Choose year, branch, CPT and PPT, then narrow to one customer and item. Inspect the trend, sparkline and spread together.
+
+**Important limitation:** The singular tab has a year selector and older measures. Confirm how the selected year intersects the rolling period.
+
+### 19 — Prototype 2 - Pricing
+
+**Status:** Prototype.
+
+**Purpose:** Investigate whether pricing level explains variance in returns.
+
+**What you see:** Pricing-level customer/item matrix with sales/cost/GP, high/average/low/spread and sparkline; monthly trend, scatter and range KPIs.
+
+**Filters:** CPT; Pricing Level; Branch; Cust Name; Item Number
+
+**How to use:** Choose a level and branch. Compare the customer and item matrix with monthly high and low lines. Inspect sales behind the largest spreads.
+
+**Important limitation:** Prototype. Scatter includes a positive-cost condition. Check whether the other visuals use the same population.
+
+### 20 — Customer / Item Margins
+
+**Status:** Saved analytical layout; runtime not verified.
+
+**Purpose:** Prioritize customer and item reviews by annual sales and spread.
+
+**What you see:** Revised rolling 12-month high/weighted/low/spread KPIs; monthly trends, sales vs spread scatter, customer/item matrix.
+
+**Filters:** CPT; PPT; Branch; Cust Name; Item Number
+
+**How to use:** Filter to one group, then use the month chart to distinguish one unusual month from repeated variation. Read the matrix for the corresponding sales base.
+
+**Important limitation:** The rolling measures use the latest invoice as anchor. An incomplete latest month may differ from a complete 12-month comparison.
+
+### 21 — Customer / Item Margins - Pricing
+
+**Status:** Saved analytical layout; runtime not verified.
+
+**Purpose:** Compare annual spread and sales concentration by applied level.
+
+**What you see:** Revised rolling 12-month range KPIs; column comparison by pricing class; customer and class scatter, detail by customer/item/applied level.
+
+**Filters:** CPT; Pricing Level; Branch; Cust Name; Item Number
+
+**How to use:** Start with one class. Compare weighted margin with extremes, then inspect the largest high-spread customers and underlying item rows.
+
+**Important limitation:** The scatter has a positive-cost filter and a saved customer/level exclusion. Values are withheld. Reconcile the chart population with the matrix.
+
+### 22 — Margin Exceptions
+
+**Status:** Saved analytical layout; runtime not verified.
+
+**Purpose:** Locate losses and exceptional transactions before considering price changes.
+
+**What you see:** Negative GP, loss-making sales, affected customers/items and exception-line count; item/customer GP loss rankings; monthly loss trend and transaction detail with invoice, quantity, unit sell/cost, extended sales/cost, GP, margin and classification.
+
+**Filters:** Exclusion Status; Exception Type; Customer Name; Pricing Classification; Item Number
+
+**How to use:** Select exception type and inclusion status. Trace loss leaders to line ID, quantity, sale and cost. A high rate can indicate an understated cost. Confirm credits separately.
+
+**Important limitation:** Excluded review takes priority over other labels. Exception count is a count of rows, not unique invoices. See calculation notes.
+
+### 23 — Pricing Impact Simulator
+
+**Status:** Exploratory only.
+
+**Purpose:** Compare two manual assumptions before a pricing review.
+
+**What you see:** Current sales, margin, GP and A/B additional GP; annual GP comparison and cumulative gain; CPT/PPT detail plus GP growth, break-even loss and flags.
+
+**Filters:** Pricing class; Branch; Region; CPT; PPT; Customer; Item; Vendor ID; Scenario A   •   Margin points; Scenario B   •   Margin points; Sales volume change (%); Unit cost change (%)
+
+**How to use:** Use the same classification and business filters for A and B. Vary uplift while holding cost and volume constant. Compare GP, cumulative gain and break-even loss. Do not add alternative scenarios.
+
+**Important limitation:** Exploratory only. A caption warns of missing PPT and vendor IDs and undefined regions. The saved script accepts a wider source list than policy.
+
+### 24 — Price Sensitivity Analysis
+
+**Status:** Saved analytical layout; runtime not verified.
+
+**Purpose:** Estimate whether a price change can support the assumed demand loss.
+
+**What you see:** Current GP, price increase, modeled volume loss, additional annual GP and break-even loss; compare elasticity assumptions and CPT/PPT gains versus volume loss; flagged detail for each customer/item.
+
+**Filters:** Branch; Region; Customer; CPT; Item ID; PPT; Vendor; Pricing class; Margin increase (percentage points); Price elasticity assumption; Unit cost change
+
+**How to use:** Select one class. Compare 5 then 3 points with the same scope, elasticity and cost. Compare modeled loss with break-even, then inspect flagged customer and item rows. A positive total can conceal losing pairs.
+
+**Important limitation:** The source page recalculates. Saving requires a separate listener. No automatic SQL persistence is demonstrated by the slicer itself.
+
+### 25 — Unclassified Pricing Opportunity
+
+**Status:** Test sample only.
+
+**Purpose:** Estimate the potential return from a margin floor for uncovered pairs.
+
+**What you see:** Sales, current GP and margin, projected GP and additional GP; current/projected GP chart, cumulative gain, top 10 CPT/PPT opportunities; detail includes proposed economics, break-even loss and invalid cost rows.
+
+**Filters:** Branch; Region; Customer; CPT; Item; PPT; Vendor; Target margin (%); Preserve higher margins; Volume change (%); Unit cost change (%)
+
+**How to use:** Read the test label first. Compare the target with current margin and keep higher margins when evaluating a floor. Check invalid costs and confirm no rule applies before recommending new coverage.
+
+**Important limitation:** The saved heading says TEST • 5% of L4. Sample pairs are not proof of real coverage gaps. SQL and this test population can differ.
+
+### 26 — Proposed Pricing Matrix & Export
+
+**Status:** Saved-scenario prototype; export gated.
+
+**Purpose:** Review saved rule changes, release status and modeled profit.
+
+**What you see:** Proposed, modified, new, requires-review and approved record counts plus additional GP; current/projected GP, GP by class and counts by status; ERP rule detail includes current/proposed value, margin and price, basis/operator, scope, dates, reason, ID and approval status.
+
+**Filters:** Saved scenario; Pricing class; Record status; Approval status; Branch; Region; Customer; CPT; Item; PPT; Vendor
+
+**How to use:** Select one saved version and narrow by status. Inspect proposal ID, basis, operator, value, price, dates and reason. Blue marks a change, orange requires review and red indicates negative projected GP. Aggregate rule totals once.
+
+**Important limitation:** The page binds saved data. There is no live source switch, save, approval or ERP action button. The text directs users to a separate utility. See release findings.
+
+## 3. Interpreting margin and pricing measures
+
+- Weighted margin = total GP divided by total sales. A $100 sale costing $75 and a $900 sale costing $810 yield $115 GP on $1,000 sales: 11.5% weighted margin, versus 17.5% arithmetic mean. Pages 16 and 17 display an arithmetic average on monthly lines; the revised pages 20–21 reference a rolling weighted measure family. The exact grain of high and low still requires live measure verification.
+- A margin spread is high less low, in percentage points when both are percent rates. A negative margin can be mathematically valid when cost exceeds sales; tiny sales denominators can create unusually large spreads. Check quantity, price, cost and exclusions before recommending any price correction.
+- Margin Exceptions uses a latest-12-month review, including nonpositive sales/cost, excluded records, negative GP/margin or margin at least 80%. An exception is a line, not a unique invoice. Excluded status takes priority. Negative GP is signed; GP loss is its positive magnitude. High margin is a signal to investigate, not proof of bad data.
+- The saved source pages have different eligibility rules. Do not assume all historical pages exclude returns, zero cost rows or the same customers. Verify whether the most recent month is complete.
+
+## 4. Pricing scenario workflow
+
+### Exploratory comparison (page 23)
+Choose a pricing class, scope and two margin increases. The saved scenario values are 3 and 10 points; saved volume change is -1% and cost change 0%. These are saved selections, not guaranteed defaults. Both scenarios share the manual volume and cost adjustments. A/B are alternatives, not gains that may be added together. This page is not an authorized release source.
+
+### Price Sensitivity Analysis (page 24)
+1. Choose class and scope; specify desired margin increase in percentage points. A 25% starting margin plus 5 points gives a 30% target.
+2. Choose the demand-response assumption (price elasticity) and cost change. Elasticity of -0.5 models approximately a 0.5% quantity decrease for each 1% relative price increase, using the implemented linear approximation.
+3. Review projected price increase, modeled loss, additional annual GP and break-even volume loss. Inspect loss-making detail even when total GP rises.
+4. Try alternative assumptions before selecting a scenario. The saved report shows L4, 3 points, -0.5 elasticity and zero cost change.
+
+**Illustrative example:** at $100 price, $75 cost and 100 units, a 5-point increase targets 30% margin and implies a price of about $107.14. Under elasticity -0.5 and unchanged costs, volume becomes about 96.43 units and additional GP is approximately $599.49. Three points yields a 28% target, about $104.17 and $355.90 additional GP. The calculation uses unrounded prices and fractional modeled volume. These are assumptions, not predicted client behavior.
+
+Previously reported historical tests generated 26,236 proposed rules each at +3, +5 and +7 margin points, with incremental GP of approximately $1.422M, $2.382M and $3.378M respectively. These were modeled scenarios, not realized client profit, and no persistent approvals were recorded.
+
+### Unclassified Pricing Opportunity (page 25)
+**Test-data warning:** the current page explicitly uses selected L4 customer/item pairs targeting 5% of L4 transaction rows as a demonstration sample. It is not evidence of real unclassified transactions. Do not save/release prices for those test pairs as genuine uncovered items.
+
+For a genuine uncovered population, start with the intended 50% target and Preserve higher margins enabled. At a 50% gross margin, price is twice adjusted unit cost; this is distinct from a 50% markup. Review volume assumptions and invalid-cost exclusions. The intended workflow uses actual unmatched matrix rules; SQL and a test preview may return different records.
+
+### From scenario to saved pricing matrix (page 26)
+1. Review the chosen parameters on page 24 or the genuine-data version of page 25.
+2. Use the separate authorized scenario-save utility/listener. Changing a slicer or saving the PBIX alone does not establish that a SQL scenario was captured. Previous prototype testing captured a 3-point scenario with a listener, then refreshed the matrix.
+3. Refresh the saved matrix and select the saved version in page 26. There is no independent live source switch or save/approval/export button on that page.
+4. Compare **current** versus **proposed** price, operator/value, margin and GP. Margin change is in percentage points. The blue, orange and red indicators identify changes, review needs and negative projected GP respectively, per saved legend. Inspect rule basis, branch, selling units, break quantities, scope, effective dates and conflicts. Do not sum overlapping scope totals.
+5. Obtain formal approval through the authorized workflow. New/modified records are not automatically approved. As of the review, the deployment of staged approval/export source restrictions was unverified.
+6. Only approved eligible records from permitted sources should enter a client ERP import. Verify installation of the source restriction before enabling export. The separate utility generates a review workbook and draft CSV; an empty export may be correct if no rule is approved.
+
+The Eclipse import format has not been verified. Never use the prototype draft CSV to update a production ERP. No customer prices were changed during this review.
+
+## 5. Troubleshooting and client release
+
+| Issue | Action |
 |---|---|
-| How profitable is my business? | Overview → Overall Margin → Monthly Stat |
-| Which customers drive losses? | Customer → Customer margin range → Margin Exceptions |
-| Which products have inconsistent pricing? | Item → Item margin range → Margin Exceptions |
-| How much profit could a price increase generate? | Pricing Impact Simulator → Price Sensitivity Analysis |
-| How sensitive is the result to losing sales? | Price Sensitivity Analysis → adjust elasticity and compare break-even |
-| How should unclassified transactions be priced? | Unclassified Pricing Opportunity → review with pricing manager |
-| How do we implement an approved pricing change? | Price Sensitivity Analysis / Unclassified → Proposed Pricing Matrix & Export → saved scenario → approval → validated ERP import |
+| Numbers disagree between pages | Match date, scope, aggregation and exclusions; verify visual filters and interactions. |
+| Blank chart | Check qualifying transactions and slicer selections. A field error or broken binding is different from no data. |
+| Unclass example shows amounts | Check for the L4 test label; do not mistake sample records for uncovered pricing. |
+| New sensitivity selection does not change the matrix | Capture a new saved scenario via authorized utility, refresh and select its version. |
+| ERP CSV has headers only | Check eligible approvals and selected saved scenario; do not bypass approval. |
+| Header branding incorrect | Check client/firm setup and authorized report; a logo is not access control. |
 
-## 4. Troubleshooting
+Before external release: capture native-resolution redacted screenshots of all pages, validate model calculations and filtering, verify renderer/interactions, resolve Monthly Stat reconciliation, verify deployment and ERP import format, test consulting-firm tenant isolation and dynamic branding, then hide/remove research and template pages where appropriate. Client portal is not yet developed.
 
-| Symptom | What to check |
-|---|---|
-| Wrong firm/client displayed | Verify report/client assignment; contact administrator if incorrect |
-| Unexpected sales, margin or counts | Check period, filter context, cost definition, exclusions and data refresh |
-| Filters do not change a visual | Check whether the page intentionally disables the interaction; administrator should verify relationships and slicer sync |
-| No Unclass results | Check whether qualifying unclassified transactions actually exist; do not fabricate data |
-| Visual error / missing field | Record page, visual and error details; administrator must repair field or measure |
-| Price preview does not update | Verify selected source, active slicers and live-preview mode |
-| Saved scenario does not update with slicer | Expected by design; create a new scenario instead |
-| Export is empty | Check eligible approved records, not merely number of proposals; unresolved or unapproved records must not export |
-| ERP import rejects file | Stop; compare verified ERP specification and test mappings before any production import |
-
-Never send client transaction or credential data through unsecured support channels. Use authorized, redacted screenshots for troubleshooting.
-
-## 5. Glossary and release checklist
-
-- **CPT/PPT:** customer/product pricing groups.
-- **ERP:** enterprise resource planning system supplying source transactional and pricing records.
-- **Weighted margin:** total GP divided by total sales. Do not average percentages across unequal sales volumes.
-- **Percentage point:** direct difference between rates, e.g. 25% to 30% = +5 points.
-- **Scenario:** hypothetical assumptions and projected outcomes, not actual pricing or realized results.
-- **Approval:** explicit authorized decision to include an eligible proposal; export does not prove ERP implementation.
-
-Before publishing a final guide:
-- Export exact visible and hidden page inventory from the current Power BI report; align names/order and reconcile any missing pages.
-- Verify measures, slicer ranges/defaults, tooltips, interactions and Monthly Stat fix against the current report.
-- Insert authorized, redacted screenshots for each actual page and use callouts to explain controls, charts and details.
-- Confirm portal and commercial save/approve/export workflow when developed.
-- Confirm tested ERP file schema, supported data feeds, user permissions, licensing and help/support process.
-- Version the guide alongside each report release.
-
-This is a working client-training and investor-diligence document. It is not yet certified as a complete manual for the latest commercial release.
+**Version history:** v0.1 documented intended page set; v0.2 reconciles the actual saved 26-page inventory and incorporates the technical review. Version 1.0 remains pending native screenshots and live validation.
