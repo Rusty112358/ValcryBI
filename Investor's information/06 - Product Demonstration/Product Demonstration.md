@@ -4,6 +4,8 @@
 
 Confidential planning draft. Not an offer of securities; forecasts, planned capabilities and proposed terms are not verified commercial results.
 
+For the full page-by-page user reference, see [Sales IQ Power BI User Guide](../../Applications/Sales%20IQ/Power%20BI%20User%20Guide.md).
+
 ## Demo narrative (10–15 minutes)
 1. Show branded client-specific overview: reporting date, firm and client name, current and rolling-period sales/GP/margin.
 2. Explore customer/item margin range and classifications L1–L4/Unclass. Demonstrate filters.

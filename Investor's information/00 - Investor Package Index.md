@@ -13,7 +13,7 @@ Raise $1,000,000 of equity capital to commercialize Sales IQ, a managed margin i
 3. [Pitch deck manuscript](03%20-%20Investor%20Pitch%20Deck/Pitch%20Deck%20Manuscript.md)
 4. [Financial projections](04%20-%20Financial%20Projections/Five-Year%20Financial%20Plan.md), [monthly model data](04%20-%20Financial%20Projections/Monthly%20Cash%20Flow.csv), [reproducible calculation](04%20-%20Financial%20Projections/financial_model.py)
 5. [Market and competition](05%20-%20Market%20and%20Competitive%20Analysis/Market%20and%20Competition.md), [approved TCO comparison](05%20-%20Market%20and%20Competitive%20Analysis/Competitive%20Cost%20Comparison.md)
-6. [Product demonstration plan](06%20-%20Product%20Demonstration/Product%20Demonstration.md)
+6. [Product demonstration plan](06%20-%20Product%20Demonstration/Product%20Demonstration.md) and [Sales IQ Power BI user guide](../Applications/Sales%20IQ/Power%20BI%20User%20Guide.md)
 7. [Technology and security roadmap](07%20-%20Technology%20Roadmap/Technology%20Roadmap.md)
 8. [Funding proposal](08%20-%20Funding%20Proposal/Funding%20Proposal.md)
 9. [Grant strategy and draft NSF pitch](09%20-%20Grant%20Applications/Grant%20Strategy%20and%20NSF%20Pitch.md)
