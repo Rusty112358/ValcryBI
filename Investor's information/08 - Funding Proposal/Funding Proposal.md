@@ -21,7 +21,7 @@ Confidential planning draft. Not an offer of securities; forecasts, planned capa
 Reserve is available for startup, legal and contract reviews, insurance, payroll burdens, training, equipment, infrastructure upgrades, software rental, marketing, working capital and other unplanned items. It is not a committed spend. Monthly budget staged against milestones; report actual against forecast each month.
 
 ## Commercial milestones and investment rationale
-Year 1 is pilot and development, using businesses introduced by investors subject to permission and commitment. No paid revenue modeled. Target commercialization in Year 2 with five paid customers; reach 15/30/50 at end of Years 3/4/5. Investment finances productionization, security, pilot learning, partner channel and scalable service, not guaranteed returns.
+Year 1 is pilot and development, using businesses introduced by investors subject to permission and commitment. No paid revenue modeled. Target commercialization in Year 2 with five paid customers; reach 15/30/50 at end of Years 3/4/5. Investment finances client portal development from scratch, productionization, security, pilot learning, partner channel and scalable service, not guaranteed returns.
 
 ## Capital adequacy
 Known expense-only cash stays positive, but reserve-spend stress reaches −$93,150 in month 27. Budget must be reviewed before closing; stage hiring and compensation, confirm infrastructure costs, and quantify staffing at scale. No dependence on grants or speculative revenue to address a projected gap. Additional equity may be needed if the committed plan cannot stay cash-positive.

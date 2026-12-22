@@ -28,13 +28,13 @@ Direct acquisition: AI-assisted target-account research, lead qualification, con
 CEO (business partner): operations, management, budget, partnerships, AI agent oversight. CTO (founder): architecture, software, data engineering, security and product roadmap. Chris (prospective): part-time client insight, validation, demos and onboarding; possible full-time role if demand warrants. Budget $75/h at assumed 20h/week. Technical developers: SQL 20h, application/integration 20h, Power BI 10h per week, all at $50/h. Hire based on relevant skills, integrity and confidentiality. Written contractor/IP/confidentiality agreements, classification, least privilege, no shared credentials; counsel reviews employment and data rights. AI not a substitute for accountability.
 
 ## 8. Technology and operational delivery
-Secure portal accepts monthly files, maps fields by ERP/version, validates input and tracks lineage. SQL standardizes masters/transactions, audit/exclusion flags, prices and calculations. Power BI provides client reports. Preserve 36 months (planned) and immutable monthly versions with rebuild capability. Report design and scenario logic are tested locally; Azure migration, tenant boundary enforcement, client self-service, ERP mapping, backups and recoveries, usage economics and monitoring must be validated in Year 1. Retention and data deletion agreements need review.
+The planned secure portal has not yet been developed. Its intended workflow is to accept monthly files, map fields by ERP/version, validate input and track lineage. SQL standardizes masters/transactions, audit/exclusion flags, prices and calculations. Power BI provides client reports. Preserve 36 months (planned) and immutable monthly versions with rebuild capability. Report design and scenario logic are tested locally; Azure migration, tenant boundary enforcement, client self-service, ERP mapping, backups and recoveries, usage economics and monitoring must be validated in Year 1. Retention and data deletion agreements need review.
 
 ## 9. Commercialization milestones
 | Phase | Target outcomes |
 |---|---|
 | Months 1–3 | Verify prototype deployment, data rights, ERP format; establish company/legal terms; secure pilot access; finalize architecture and costs |
-| Months 4–6 | Implement isolated cloud environment, portal, ingestion, backup/restore; test multiple file formats |
+| Months 4–6 | Design and build the client portal from scratch, implement isolated cloud environment, ingestion, backup/restore; test multiple file formats |
 | Months 7–9 | Run investor-introduced pilots, refine pricing workflow, train users; monitor accuracy and adoption |
 | Months 10–12 | Complete pilot acceptance, independent security review as appropriate, collect authorized case studies, finalize subscription and launch readiness |
 | Year 2 | Commercial launch; 5 paying clients at year-end |

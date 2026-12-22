@@ -23,7 +23,7 @@ Raise $1,000,000 of equity capital to commercialize Sales IQ, a managed margin i
 ## Draft ground rules
 - Founder-approved assumptions: $6,000/month core pricing; U.S. wholesale distributors with $10m+ annual sales, no cap; 0/5/15/30/50 paid clients at year-end; Year 1 investor-introduced pilots; $200k CTO, $100k CEO, prospective Chris $75/h, development contractors $50/h. Chris's 20h/week and collective 50h/week technical schedule are model assumptions.
 - The base revenue illustration uses full direct-list pricing and excludes all add-on and grant revenue. Partner mix, discounts and retention sensitivities must be disclosed.
-- Working proof of concept, not production-ready SaaS; no signed client, paid revenue, investor or grant claimed.
+- Working proof of concept, not production-ready SaaS; client portal development has not started and is a Year 1 priority; no signed client, paid revenue, investor or grant claimed.
 - IP arrangement and entity formation/ownership must be documented with counsel. No P2 confidential data, code, customer lists or third-party proprietary assets should be shared without documented permission.
 - Before external circulation: verify source rights, market benchmarks, ERP export format, service costs, founder/team commitment, legal terms and forecast funding gap. Pitch deck manuscript is the content draft, not a rendered PPTX.
 

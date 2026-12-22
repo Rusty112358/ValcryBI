@@ -5,6 +5,7 @@
 Confidential planning draft. Not an offer of securities; forecasts, planned capabilities and proposed terms are not verified commercial results.
 
 ## Before external investor presentation
+- [ ] Design and build client portal from scratch; test onboarding, uploads, status, secure report access, scenario approvals and exports.
 - [ ] Confirm founder/management biographies, entity formation, ownership and IP title/license; counsel review P2 obligations and data-use permission.
 - [ ] Document investor ask and staged milestones; negotiate equity and governance later.
 - [ ] Validate software licenses, Azure capacity, Power BI embedding, commercial AI/API costs and growth budgets.
